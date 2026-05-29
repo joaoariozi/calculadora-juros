@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juros Simples e Compostos</title>
+    <link rel="stylesheet" href="explicacao.css">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💰 Juros Simples e Compostos</h1>
+            <p>Aprenda a diferença entre os dois tipos de juros</p>
+        </header>
+
+        <!-- JUROS SIMPLES -->
+        <div class="card">
+            <h2>📊 O que é Juros Simples?</h2>
+            <p>É quando o juro é calculado <strong>apenas sobre o valor inicial</strong>. Você ganha a mesma quantidade de juro a cada mês/ano.</p>
+            
+            <div class="formula-section">
+                <h3>Fórmula Simples</h3>
+                <div class="formula">
+                    $$J = C \times i \times t$$
+                </div>
+                <p><strong>J</strong> = Juro | <strong>C</strong> = Capital | <strong>i</strong> = Taxa | <strong>t</strong> = Tempo</p>
+            </div>
+
+            <div class="example">
+                <h4>📌 Exemplo</h4>
+                <p>Você investe <strong>R$ 1.000</strong> com <strong>5% de juro ao mês</strong> por <strong>3 meses</strong></p>
+                <p>Juro = 1.000 × 0,05 × 3 = <strong>R$ 150</strong></p>
+                <p>Total = 1.000 + 150 = <strong>R$ 1.150</strong></p>
+                <p style="margin-top: 10px; background: #fff; padding: 8px; border-radius: 5px; font-weight: bold;">💡 Você ganha R$ 50 por mês (sempre igual!)</p>
+            </div>
+        </div>
+
+        <!-- JUROS COMPOSTOS -->
+        <div class="card">
+            <h2>📈 O que é Juros Compostos?</h2>
+            <p>É quando o juro é calculado <strong>sobre o valor anterior + o juro já ganho</strong>. É "juro sobre juro" - cresce mais rápido!</p>
+            
+            <div class="formula-section">
+                <h3>Fórmula Composta</h3>
+                <div class="formula">
+                    $$M = C \times (1 + i)^t$$
+                </div>
+                <p><strong>M</strong> = Montante | <strong>C</strong> = Capital | <strong>i</strong> = Taxa | <strong>t</strong> = Tempo</p>
+            </div>
+
+            <div class="example">
+                <h4>📌 Exemplo (Mesmo caso)</h4>
+                <p>Você investe <strong>R$ 1.000</strong> com <strong>5% de juro ao mês</strong> por <strong>3 meses</strong></p>
+                <p>M = 1.000 × (1 + 0,05)³ = 1.000 × 1,158 = <strong>R$ 1.157,63</strong></p>
+                <p>Juro Total = 1.157,63 - 1.000 = <strong>R$ 157,63</strong></p>
+                <p style="margin-top: 10px; background: #fff; padding: 8px; border-radius: 5px; font-weight: bold;">💡 Mês 1: R$ 50 | Mês 2: R$ 52,50 | Mês 3: R$ 55,13</p>
+            </div>
+        </div>
+
+        <!-- COMPARAÇÃO -->
+        <div class="card">
+            <h2>⚖️ Qual é a Diferença?</h2>
+            <table class="comparison-table">
+                <tr>
+                    <th>Aspecto</th>
+                    <th>Simples</th>
+                    <th>Composto</th>
+                </tr>
+                <tr>
+                    <td><strong>Crescimento</strong></td>
+                    <td>Linear (constante)</td>
+                    <td>Exponencial (acelerado)</td>
+                </tr>
+                <tr>
+                    <td><strong>Juro por período</strong></td>
+                    <td>Sempre igual</td>
+                    <td>Aumenta cada período</td>
+                </tr>
+                <tr>
+                    <td><strong>Lucratividade</strong></td>
+                    <td>Menor</td>
+                    <td>Maior</td>
+                </tr>
+                <tr>
+                    <td><strong>Uso</strong></td>
+                    <td>Empréstimos simples</td>
+                    <td>Investimentos, poupança</td>
+                </tr>
+            </table>
+
+            <div class="example" style="margin-top: 20px;">
+                <h4>📊 Resumo do Exemplo</h4>
+                <p><strong>Juros Simples:</strong> R$ 1.150 (ganho: R$ 150)</p>
+                <p><strong>Juros Compostos:</strong> R$ 1.157,63 (ganho: R$ 157,63)</p>
+                <p style="margin-top: 10px; color: #764ba2; font-weight: bold;">✨ Diferença: R$ 7,63 a mais com compostos!</p>
+            </div>
+        </div>
+
+        <div class="btn-container">
+            <button class="btn" onclick="location.href='index.html'; return false;">← Voltar à Calculadora</button>
+        </div>
+    </div>
+</body>
+</html>
